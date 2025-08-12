@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สุขสันต์วันแม่จากเฟิร์ส</title>
+    <style>
+        body {
+            font-family: 'Srisakdi', sans-serif; /* ตัวอย่างฟอนต์ หากไม่มีให้เปลี่ยนเป็นฟอนต์อื่นที่ชอบ */
+            background-color: #e0f7fa; /* สีฟ้าอ่อน */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            background-color: #ffffff; /* สีขาว */
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            text-align: center;
+            max-width: 80%;
+            animation: fadeIn 1s ease-out;
+        }
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(-20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        h1 {
+            color: #03a9f4; /* สีฟ้าสด */
+            margin-bottom: 20px;
+        }
+        .message {
+            font-size: 1.5em;
+            line-height: 1.8;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .heart {
+            font-size: 2em;
+            color: #f44336; /* สีแดงหัวใจ */
+            margin-bottom: 20px;
+            animation: pulse 1.5s infinite alternate;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.1); }
+        }
+        .sender {
+            font-style: italic;
+            color: #777;
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Srisakdi&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>สุขสันต์วันแม่ครับ</h1>
+        <div class="message">
+            เว็บไซท์นี้ผมเขียนมาเพื่ออวยพร ขอให้แม่สุขภาพแข็งแรงไม่เจ็บไข้ได้ป่วย มีอายุยืนยาว การงานรุ่งเรือง ชีวิตอยู่ดีมีสุขนะครับ
+        </div>
+        <div class="heart">❤️</div>
+        <div class="sender">จาก เฟิร์ส</div>
+    </div>
+</body>
+</html>
